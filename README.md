@@ -1,4 +1,3 @@
-.# Ex.07 Restaurant Website
 ## Date: 9.12.26
 
 ## AIM:
