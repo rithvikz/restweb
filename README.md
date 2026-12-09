@@ -293,6 +293,7 @@ menu.html
 '''
 
 ## OUTPUT:
+<img width="1822" height="1037" alt="output restweb" src="https://github.com/user-attachments/assets/10dec20f-d1c8-4e60-b073-076ff7048d9a" />
 
 
 ## RESULT:
